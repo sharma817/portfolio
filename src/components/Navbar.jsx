@@ -32,7 +32,7 @@ function Navbar() {
 
       {/* Mobile Dropdown */}
       {isOpen && (
-        <ul className="md:hidden bg-slate-800 flex flex-col items-center py-4 space-y-4">
+        <ul className="md:hidden bg-slate-800 flex flex-col items-left py-4 space-y-4">
           <li><a href="#about" onClick={() => setIsOpen(false)}>About</a></li>
           <li><a href="#skills" onClick={() => setIsOpen(false)}>Skills</a></li>
           <li><a href="#projects" onClick={() => setIsOpen(false)}>Projects</a></li>
